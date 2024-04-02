@@ -4,3 +4,5 @@ I have this idea, and I wonder how well it would work. And if people would like 
 
 You could have separate pages for:
 * [[Characters]]
+* [[Sessions]]
+* Etc.
